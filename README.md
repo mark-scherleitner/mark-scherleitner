@@ -1,4 +1,4 @@
-### Hi, ich bin Mark Scherlei 👋
+### Hi, ich bin Mark Scherleitner 👋
 
 Ich studiere **Wirtschaftsinformatik** an der **JKU Linz** und verbinde Softwareentwicklung mit unternehmerischem Denken. Mich interessiert nicht nur, *wie* man Systeme technisch sauber baut, sondern *warum* sie echten Mehrwert schaffen.
 
